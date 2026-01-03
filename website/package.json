@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@xstyled/styled-components": "^3.5.1",
-    "gatsby": "^4.6.0",
+    "gatsby": "^4.25.7",
     "gatsby-plugin-google-analytics": "^4.6.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
